@@ -1,3 +1,3 @@
-# Welcome to the Pets for PocketMine Informations Page!
+# Welcome to the Pets for PocketMine Informations Wiki!
 ### Here is where all your questions on the Pets plugin will be answered!
-Further Information Coming soon
+Further Information Coming Soon...
